@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+# OS
+.DS_Store
+# Videos / images / data
+data/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
